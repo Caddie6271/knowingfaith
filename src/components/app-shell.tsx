@@ -1,6 +1,7 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import { SettingsDialog } from "@/components/settings-dialog";
+import { FooterCredit } from "@/components/site-footer";
 import { Logo } from "@/components/logo";
 import { useStudy } from "@/lib/study-store";
 
@@ -68,6 +69,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             Contact
           </Link>
         </nav>
+        <FooterCredit className="mt-2" />
       </footer>
     </div>
   );
